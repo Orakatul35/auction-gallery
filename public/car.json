@@ -1,0 +1,73 @@
+[
+    {
+      "id": "1",
+      "title": "Vintage Leica M3 Camera",
+      "name" :  "Vintage Leica M3 Camera",
+      "description": "Stylish and durable vintage leather bag, perfect for daily use or travel.",
+      "currentBidPrice": 120,
+      "timeLeft": "2 Days left",
+      "bidsCount": 8,
+      "image": "https://i.postimg.cc/rs8gms2C/Bid1-min.png"
+    },
+    {
+      "id": "2",
+      "title": "1965 Gibson SG Standard Electric Guitar",
+      "name": "1965 Gibson SG Standard Electric Guitar",
+      "description": "Classic silver pocket watch with intricate engravings and working mechanism.",
+      "currentBidPrice": 200,
+      "timeLeft": "2 Days left",
+      "bidsCount": 12,
+      "image": "https://i.postimg.cc/cJhrdSVn/Bid2-min.png"
+    },
+    {
+      "id": "3",
+      "title": "Original Apple Macintosh 128K (1984)",
+      "name": "Original Apple Macintosh 128K (1984)",
+      "description": "RGB backlit mechanical keyboard with customizable keys and fast response time.",
+      "currentBidPrice": 300,
+      "timeLeft": "2 Days left",
+      "bidsCount": 6,
+      "image": "https://i.postimg.cc/9fkzDpQm/Bid3-min.png"
+    },
+    {
+      "id": "4",
+      "title": "Rolex Submariner 16610",
+      "name": "Rolex Submariner 16610",
+      "description": "Collector's edition comic in mint condition, a must-have for fans.",
+      "currentBidPrice": 400,
+      "timeLeft": "2 Days left", 
+      "bidsCount": 18,
+      "image": "https://i.postimg.cc/pTVq7HFT/Bid4-min.png"
+    },
+    {
+      "id": "5",
+      "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+      "name": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+      "description": "Compact and powerful earbuds with noise cancellation and long battery life.",
+      "currentBidPrice": 250,
+      "timeLeft": "2 Days left",
+      "bidsCount": 4,
+      "image": "https://i.postimg.cc/QC2gXGHc/Bid5-min.png"
+    },
+    {
+      "id": "6",
+      "title": "Mid-Century Modern Eames Lounge Chair",
+      "name": "Mid-Century Modern Eames Lounge Chair",
+      "description": "Beautifully carved wooden chess set with storage box.",
+      "currentBidPrice": 350,
+      "timeLeft": "2 Days left",
+      "bidsCount": 10,
+      "image": "https://i.postimg.cc/dtFmSvcK/Bid6-min.png"
+    },
+    {
+      "id": "7",
+      "title": "Banksy Original Screen Print",
+      "name": "Banksy Original Screen Print",
+      "description": "High-resolution DSLR camera with standard zoom lens, great for beginners.",
+      "currentBidPrice":150,
+      "timeLeft": "2 Days left",
+      "bidsCount": 14,
+      "image": "https://i.postimg.cc/HxC9DC85/Bid7-min.png"
+    }
+  ]
+  
