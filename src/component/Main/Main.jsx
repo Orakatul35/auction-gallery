@@ -59,7 +59,7 @@ const Main = () => {
                     />
                     <span className="font-medium">{car.name}</span>
                   </td>
-                  <td className="px-6 py-4">${car.currentBidPrice}</td>
+                  <td className="px-6 py-4 font-medium">${car.currentBidPrice}</td>
                   <td className="px-6 py-4 text-blue-600 font-medium">{car.timeLeft}</td>
                   <td className="px-6 py-4">
                     <button
