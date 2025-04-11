@@ -35,7 +35,12 @@ const Main = () => {
     .reduce((total, index) => total + Number(cars[index]?.currentBidPrice || 0), 0);
 
   return (
-    <div className='bg-gray-100 py-10 flex'>
+    <div>
+      <div className='bg-gray-300 px-12 pt-10 text-gray-700'>
+      <h1 className='text-4xl font-semibold'>Active Auctions</h1>
+      <p className='text-lg'>Discover and bid on extraordinary items</p>
+      </div>
+      <div className='bg-gray-300 py-7 flex'>
       {/* Left side - Car Table */}
       <div className="p-4 w-7/12 bg-white rounded-3xl mx-10 mt-10 ">
         <div className="overflow-x-auto">
@@ -85,7 +90,7 @@ const Main = () => {
       <div className='mt-10'>
         <div className="bg-white rounded-2xl w-96 shadow-sm overflow-hidden">
           <div className="px-5 py-4 border-b border-gray-200">
-            <h2 className="flex items-center gap-2 text-blue-900 text-[16px] font-semibold">
+            <h2 className="flex justify-center items-center gap-2 text-blue-900 text-[16px] font-semibold">
               <FaRegHeart /> Favorite Items
             </h2>
           </div>
@@ -101,8 +106,8 @@ const Main = () => {
                   />
                   <div className="flex flex-col flex-grow">
                     <span className="font-semibold text-gray-800">{cars[index]?.name}</span>
-                    <span className="text-gray-600 text-sm">${cars[index]?.currentBidPrice}</span>
-                    <span className="text-blue-500 text-xs">Bids: {cars[index]?.bidsCount}</span>
+                    <span className="text-gray-600 text-sm font-bold">${cars[index]?.currentBidPrice}</span>
+                    <span className="text-gray-600 text-sm font-bold">Bids: {cars[index]?.bidsCount}</span>
                   </div>
                   <button
                     className="text-red-500 hover:text-red-700 text-lg"
@@ -132,6 +137,7 @@ const Main = () => {
       </div>
 
       <ToastContainer position="top-right" autoClose={2000} />
+    </div>
     </div>
   );
 };
